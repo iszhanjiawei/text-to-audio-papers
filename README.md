@@ -1,4 +1,4 @@
-## Updated on 2026.12.02
+## Updated on 2026.12.03
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,14 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-02**|**Synthetic Reference Audio: Generated Sound as an Intermediate Step to Real Library Recordings in Film Sound Design**|Christoph Johannes Weber et.al.|[2612.03517](http://arxiv.org/abs/2612.03517)|null|
+|**2026-12-02**|**GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation**|Yijun Liu et.al.|[2612.01798](http://arxiv.org/abs/2612.01798)|null|
+|**2026-12-01**|**Multimodal AI Detection In Two Words**|Daniel Fein et.al.|[2612.02621](http://arxiv.org/abs/2612.02621)|null|
+|**2026-12-01**|**DIAL: Diffusion Post-Training for Inference-Time Adjustable Alignment by Reward Importance and Strength**|Masato Ishii et.al.|[2612.01075](http://arxiv.org/abs/2612.01075)|null|
+|**2026-11-30**|**Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation**|Shuitsu Koyama et.al.|[2611.41822](http://arxiv.org/abs/2611.41822)|null|
+|**2026-11-30**|**Decoupled Adaptation, Joint Alteration: Instruction-Guided Audio-Video Editing Made Simple**|Yujia Hu et.al.|[2611.41728](http://arxiv.org/abs/2611.41728)|null|
+|**2026-11-30**|**V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation**|Saksham Singh Kushwaha et.al.|[2611.40630](http://arxiv.org/abs/2611.40630)|null|
+|**2026-11-30**|**Splytters: A Python Library for Adversarial Data Splits**|Stefan Larson et.al.|[2611.40376](http://arxiv.org/abs/2611.40376)|null|
 |**2026-11-26**|**Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data**|Yu-Xiang Lin et.al.|[2611.36734](http://arxiv.org/abs/2611.36734)|null|
 |**2026-11-26**|**GenAV-1.5M: Scaling In-the-Wild Audio-Visual Data for Generation**|Saksham Singh Kushwaha et.al.|[2611.36699](http://arxiv.org/abs/2611.36699)|null|
 |**2026-11-25**|**Pixel is All You Need**|Jie Chu et.al.|[2611.22820](http://arxiv.org/abs/2611.22820)|null|
@@ -1245,5 +1253,5 @@
 |**2003-07-30**|**Web Access to Cultural Heritage for the Disabled**|Jonathan P. Bowen et.al.|[cs/0307068](http://arxiv.org/abs/cs/0307068)|null|
 |**2003-05-29**|**Developing Open Data Models for Linguistic Field Data**|Baden Hughes et.al.|[cs/0305053](http://arxiv.org/abs/cs/0305053)|null|
 
-<p align=right>(<a href=#updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
