@@ -1,4 +1,4 @@
-## Updated on 2026.12.03
+## Updated on 2026.12.04
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,8 +14,10 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**Extending GPU Databases with Semantic Queries over Multimodal Data**|Rathijit Sen et.al.|[2612.05153](http://arxiv.org/abs/2612.05153)|null|
 |**2026-12-02**|**Synthetic Reference Audio: Generated Sound as an Intermediate Step to Real Library Recordings in Film Sound Design**|Christoph Johannes Weber et.al.|[2612.03517](http://arxiv.org/abs/2612.03517)|null|
 |**2026-12-02**|**GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation**|Yijun Liu et.al.|[2612.01798](http://arxiv.org/abs/2612.01798)|null|
+|**2026-12-02**|**GASA: A Structured Alignment Benchmark for Text-to-Audio Generation**|Yuan Zhang et.al.|[2612.04530](http://arxiv.org/abs/2612.04530)|null|
 |**2026-12-01**|**Multimodal AI Detection In Two Words**|Daniel Fein et.al.|[2612.02621](http://arxiv.org/abs/2612.02621)|null|
 |**2026-12-01**|**DIAL: Diffusion Post-Training for Inference-Time Adjustable Alignment by Reward Importance and Strength**|Masato Ishii et.al.|[2612.01075](http://arxiv.org/abs/2612.01075)|null|
 |**2026-11-30**|**Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation**|Shuitsu Koyama et.al.|[2611.41822](http://arxiv.org/abs/2611.41822)|null|
@@ -1253,5 +1255,5 @@
 |**2003-07-30**|**Web Access to Cultural Heritage for the Disabled**|Jonathan P. Bowen et.al.|[cs/0307068](http://arxiv.org/abs/cs/0307068)|null|
 |**2003-05-29**|**Developing Open Data Models for Linguistic Field Data**|Baden Hughes et.al.|[cs/0305053](http://arxiv.org/abs/cs/0305053)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
