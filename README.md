@@ -1,4 +1,4 @@
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-04**|**Rethinking Text-First Pretraining for Audio Language Models**|Joosung Lee et.al.|[2612.06721](http://arxiv.org/abs/2612.06721)|null|
 |**2026-12-03**|**Extending GPU Databases with Semantic Queries over Multimodal Data**|Rathijit Sen et.al.|[2612.05153](http://arxiv.org/abs/2612.05153)|null|
 |**2026-12-02**|**Synthetic Reference Audio: Generated Sound as an Intermediate Step to Real Library Recordings in Film Sound Design**|Christoph Johannes Weber et.al.|[2612.03517](http://arxiv.org/abs/2612.03517)|null|
 |**2026-12-02**|**GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation**|Yijun Liu et.al.|[2612.01798](http://arxiv.org/abs/2612.01798)|null|
@@ -1255,5 +1256,5 @@
 |**2003-07-30**|**Web Access to Cultural Heritage for the Disabled**|Jonathan P. Bowen et.al.|[cs/0307068](http://arxiv.org/abs/cs/0307068)|null|
 |**2003-05-29**|**Developing Open Data Models for Linguistic Field Data**|Baden Hughes et.al.|[cs/0305053](http://arxiv.org/abs/cs/0305053)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
