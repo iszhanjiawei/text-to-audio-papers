@@ -14,7 +14,11 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-07**|**RegGraft: Region-Aware Block Reuse in Diffusion Transformers**|Donghao Song et.al.|[2612.10774](http://arxiv.org/abs/2612.10774)|null|
+|**2026-12-07**|**ACMAudio: Navigating Reference-Induced Desynchronization in Audio-Conditioned Video-to-Audio Generation**|Insung Lee et.al.|[2612.10648](http://arxiv.org/abs/2612.10648)|null|
+|**2026-12-06**|**RoomSFX: Compositional Video-to-Audio Generation with Vision-Grounded Room Impulse Responses and Editable Stems**|Hyeonwoo Park et.al.|[2612.09564](http://arxiv.org/abs/2612.09564)|null|
 |**2026-12-04**|**Rethinking Text-First Pretraining for Audio Language Models**|Joosung Lee et.al.|[2612.06721](http://arxiv.org/abs/2612.06721)|null|
+|**2026-12-04**|**A Twin Knows What Pixels Don't: Video Generators as Physically Grounded Robot World Models**|Chen Chen et.al.|[2612.08422](http://arxiv.org/abs/2612.08422)|null|
 |**2026-12-03**|**Extending GPU Databases with Semantic Queries over Multimodal Data**|Rathijit Sen et.al.|[2612.05153](http://arxiv.org/abs/2612.05153)|null|
 |**2026-12-02**|**Synthetic Reference Audio: Generated Sound as an Intermediate Step to Real Library Recordings in Film Sound Design**|Christoph Johannes Weber et.al.|[2612.03517](http://arxiv.org/abs/2612.03517)|null|
 |**2026-12-02**|**GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation**|Yijun Liu et.al.|[2612.01798](http://arxiv.org/abs/2612.01798)|null|
@@ -25,6 +29,7 @@
 |**2026-11-30**|**Decoupled Adaptation, Joint Alteration: Instruction-Guided Audio-Video Editing Made Simple**|Yujia Hu et.al.|[2611.41728](http://arxiv.org/abs/2611.41728)|null|
 |**2026-11-30**|**V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation**|Saksham Singh Kushwaha et.al.|[2611.40630](http://arxiv.org/abs/2611.40630)|null|
 |**2026-11-30**|**Splytters: A Python Library for Adversarial Data Splits**|Stefan Larson et.al.|[2611.40376](http://arxiv.org/abs/2611.40376)|null|
+|**2026-11-27**|**SplatSound: Synchronized Audio-Visual Scenes with 3D Gaussian Splatting**|Ellie L. Zhang et.al.|[2612.08116](http://arxiv.org/abs/2612.08116)|null|
 |**2026-11-26**|**Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data**|Yu-Xiang Lin et.al.|[2611.36734](http://arxiv.org/abs/2611.36734)|null|
 |**2026-11-26**|**GenAV-1.5M: Scaling In-the-Wild Audio-Visual Data for Generation**|Saksham Singh Kushwaha et.al.|[2611.36699](http://arxiv.org/abs/2611.36699)|null|
 |**2026-11-25**|**Pixel is All You Need**|Jie Chu et.al.|[2611.22820](http://arxiv.org/abs/2611.22820)|null|
