@@ -1,4 +1,4 @@
-## Updated on 2026.12.08
+## Updated on 2026.12.09
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-08**|**FoleyStream: Real-Time Streaming Audio Generation for Long Videos**|Mengmeng Ge et.al.|[2612.12604](http://arxiv.org/abs/2612.12604)|null|
+|**2026-12-08**|**StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation**|Qirui Chen et.al.|[2612.12344](http://arxiv.org/abs/2612.12344)|null|
 |**2026-12-07**|**RegGraft: Region-Aware Block Reuse in Diffusion Transformers**|Donghao Song et.al.|[2612.10774](http://arxiv.org/abs/2612.10774)|null|
 |**2026-12-07**|**ACMAudio: Navigating Reference-Induced Desynchronization in Audio-Conditioned Video-to-Audio Generation**|Insung Lee et.al.|[2612.10648](http://arxiv.org/abs/2612.10648)|null|
 |**2026-12-06**|**RoomSFX: Compositional Video-to-Audio Generation with Vision-Grounded Room Impulse Responses and Editable Stems**|Hyeonwoo Park et.al.|[2612.09564](http://arxiv.org/abs/2612.09564)|null|
@@ -1261,5 +1263,5 @@
 |**2003-07-30**|**Web Access to Cultural Heritage for the Disabled**|Jonathan P. Bowen et.al.|[cs/0307068](http://arxiv.org/abs/cs/0307068)|null|
 |**2003-05-29**|**Developing Open Data Models for Linguistic Field Data**|Baden Hughes et.al.|[cs/0305053](http://arxiv.org/abs/cs/0305053)|null|
 
-<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261209>back to top</a>)</p>
 
