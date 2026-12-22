@@ -14,6 +14,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-21**|**Omni-Agent: Harnessing Agents for Any Modality**|Hao Fei et.al.|[2612.35524](http://arxiv.org/abs/2612.35524)|null|
 |**2026-12-18**|**jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities**|Florian Hönicke et.al.|[2612.31221](http://arxiv.org/abs/2612.31221)|null|
 |**2026-12-15**|**FoleyStream: Real-Time Streaming Audio Generation for Long Videos**|Mengmeng Ge et.al.|[2612.12604](http://arxiv.org/abs/2612.12604)|null|
 |**2026-12-15**|**HAVE: A Hierarchical and Fine-Grained Evaluation Framework for Text-to-Audio-Visual Generation**|Chunnan Shang et.al.|[2612.24030](http://arxiv.org/abs/2612.24030)|null|
