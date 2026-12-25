@@ -14,6 +14,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue**|José Carlos García Ortega et.al.|[2612.40932](http://arxiv.org/abs/2612.40932)|null|
 |**2026-12-21**|**Omni-Agent: Harnessing Agents for Any Modality**|Hao Fei et.al.|[2612.35524](http://arxiv.org/abs/2612.35524)|null|
 |**2026-12-18**|**jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities**|Florian Hönicke et.al.|[2612.31221](http://arxiv.org/abs/2612.31221)|null|
 |**2026-12-15**|**FoleyStream: Real-Time Streaming Audio Generation for Long Videos**|Mengmeng Ge et.al.|[2612.12604](http://arxiv.org/abs/2612.12604)|null|
