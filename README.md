@@ -14,13 +14,13 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**Audio Event Retrieval using Latent Sparse Terms**|Reihaneh Iranmanesh et.al.|[2612.20996](http://arxiv.org/abs/2612.20996)|null|
 |**2026-12-24**|**SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue**|José Carlos García Ortega et.al.|[2612.40932](http://arxiv.org/abs/2612.40932)|null|
 |**2026-12-21**|**Omni-Agent: Harnessing Agents for Any Modality**|Hao Fei et.al.|[2612.35524](http://arxiv.org/abs/2612.35524)|null|
 |**2026-12-18**|**jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities**|Florian Hönicke et.al.|[2612.31221](http://arxiv.org/abs/2612.31221)|null|
 |**2026-12-15**|**FoleyStream: Real-Time Streaming Audio Generation for Long Videos**|Mengmeng Ge et.al.|[2612.12604](http://arxiv.org/abs/2612.12604)|null|
 |**2026-12-15**|**HAVE: A Hierarchical and Fine-Grained Evaluation Framework for Text-to-Audio-Visual Generation**|Chunnan Shang et.al.|[2612.24030](http://arxiv.org/abs/2612.24030)|null|
 |**2026-12-14**|**HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds**|Hao Ai et.al.|[2612.22396](http://arxiv.org/abs/2612.22396)|null|
-|**2026-12-13**|**Audio Event Retrieval using Latent Sparse Terms**|Reihaneh Iranmanesh et.al.|[2612.20996](http://arxiv.org/abs/2612.20996)|null|
 |**2026-12-11**|**Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards**|Chenyu Wang et.al.|[2612.18391](http://arxiv.org/abs/2612.18391)|null|
 |**2026-12-10**|**AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model**|Sichen Zhu et.al.|[2612.16135](http://arxiv.org/abs/2612.16135)|null|
 |**2026-12-10**|**StemCue: Editor-Controlled Video-to-Audio Generation with Per-Stem Timelines for Film Post-Production**|Jiu Feng et.al.|[2612.17710](http://arxiv.org/abs/2612.17710)|null|
