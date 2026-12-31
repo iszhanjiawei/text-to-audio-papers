@@ -1,4 +1,4 @@
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction**|Jinwoo Jung et.al.|[2612.47778](http://arxiv.org/abs/2612.47778)|null|
 |**2026-12-29**|**LegatoServe: Goodput-Optimized Serving for Real-Time Streaming Text-to-Speech**|Fei Fang et.al.|[2612.46294](http://arxiv.org/abs/2612.46294)|null|
 |**2026-12-28**|**Audio Event Retrieval using Latent Sparse Terms**|Reihaneh Iranmanesh et.al.|[2612.20996](http://arxiv.org/abs/2612.20996)|null|
 |**2026-12-24**|**SherryOmni: How Far Can One GPU Take You? Parameter-Efficient Adaptation of Qwen4 for Spoken Dialogue**|José Carlos García Ortega et.al.|[2612.40932](http://arxiv.org/abs/2612.40932)|null|
@@ -1276,5 +1277,5 @@
 |**2003-07-30**|**Web Access to Cultural Heritage for the Disabled**|Jonathan P. Bowen et.al.|[cs/0307068](http://arxiv.org/abs/cs/0307068)|null|
 |**2003-05-29**|**Developing Open Data Models for Linguistic Field Data**|Baden Hughes et.al.|[cs/0305053](http://arxiv.org/abs/cs/0305053)|null|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
