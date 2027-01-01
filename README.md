@@ -14,6 +14,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents**|Haoran Luo et.al.|[2612.51000](http://arxiv.org/abs/2612.51000)|null|
 |**2026-12-30**|**ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction**|Jinwoo Jung et.al.|[2612.47778](http://arxiv.org/abs/2612.47778)|null|
 |**2026-12-29**|**LegatoServe: Goodput-Optimized Serving for Real-Time Streaming Text-to-Speech**|Fei Fang et.al.|[2612.46294](http://arxiv.org/abs/2612.46294)|null|
 |**2026-12-28**|**Audio Event Retrieval using Latent Sparse Terms**|Reihaneh Iranmanesh et.al.|[2612.20996](http://arxiv.org/abs/2612.20996)|null|
